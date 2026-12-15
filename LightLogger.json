@@ -1,7 +1,7 @@
 {
   "fileName": "LightLogger.json",
   "name": "LightLogger",
-  "version": "2026.1.0",
+  "version": "2026.2.0",
   "frcYear": "2026",
   "uuid": "61cd8687-427e-4445-acdf-04ed311d74f7",
   "mavenUrls": [
@@ -12,7 +12,7 @@
     {
       "groupId": "io.github.jamesehart.lightlogger",
       "artifactId": "lightlogger-java",
-      "version": "2026.1.0"
+      "version": "2026.2.0"
     }
   ],
   "jniDependencies": [],

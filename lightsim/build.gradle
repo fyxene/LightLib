@@ -1,6 +1,6 @@
 // Bump this (and the versions in LightSim.json) for every release.
 group = 'io.github.jamesehart.lightsim'
-version = '2026.1.0'
+version = '2026.2.0'
 
 def phoenix6Version = '26.3.0'
 def phoenix5Version = '5.36.0'

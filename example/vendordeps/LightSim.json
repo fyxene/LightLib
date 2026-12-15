@@ -1,7 +1,7 @@
 {
   "fileName": "LightSim.json",
   "name": "LightSim",
-  "version": "2026.1.0",
+  "version": "2026.2.0",
   "frcYear": "2026",
   "uuid": "59ac01b9-65a9-41f4-b3a1-4c99ba190763",
   "mavenUrls": [
@@ -13,7 +13,7 @@
     {
       "groupId": "io.github.jamesehart.lightsim",
       "artifactId": "lightsim-java",
-      "version": "2026.1.0"
+      "version": "2026.2.0"
     },
     {
       "groupId": "org.dyn4j",
