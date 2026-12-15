@@ -1,7 +1,7 @@
 {
   "fileName": "LightUtil.json",
   "name": "LightUtil",
-  "version": "2026.1.0",
+  "version": "2026.2.0",
   "frcYear": "2026",
   "uuid": "ac40c033-bf8f-4c6c-aa17-ff84f100cc23",
   "mavenUrls": [
@@ -12,7 +12,7 @@
     {
       "groupId": "io.github.jamesehart.lightutil",
       "artifactId": "lightutil-java",
-      "version": "2026.1.0"
+      "version": "2026.2.0"
     }
   ],
   "jniDependencies": [],

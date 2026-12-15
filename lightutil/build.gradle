@@ -1,6 +1,6 @@
 // Bump this (and the versions in LightUtil.json) for every release.
 group = 'io.github.jamesehart.lightutil'
-version = '2026.1.0'
+version = '2026.2.0'
 
 dependencies {
     // Command-based and the AprilTag field layouts. Every robot project already has these.
